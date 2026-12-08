@@ -1,4 +1,4 @@
-# KURD-AI
+# KURD AI
 The Future of Artificial Intelligence
 🟢 KURD-AI
 
